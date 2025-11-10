@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --ease-spin: cubic-bezier(0.25, 1, 0.3, 1);
+  --spin-duration: 5s;
+}
